@@ -197,14 +197,14 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushantpal00
 | 👥 Followers | **7** |
 | ⭐ Total Stars | **17** |
 | 🍴 Total Forks | **1** |
-| 🟩 Total Contributions (this year) | **474** |
+| 🟩 Total Contributions (this year) | **475** |
 
 ### 🔥 Contribution Streak *(full year via GraphQL)*
 
 | 🟢 Current Streak | 🏆 Longest Streak | 💻 Total Active Days |
 |:-----------------:|:-----------------:|:--------------------:|
-| **0 days** | **126 days** | **208** |
-| N/A → N/A | 06/19 → 10/22 | this year |
+| **1 days** | **126 days** | **209** |
+| 01/01 → 01/01 | 06/19 → 10/22 | this year |
 
 ### 🗂️ Top Languages
 
@@ -214,7 +214,7 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushantpal00
 `Java          ` █░░░░░░░░░░░░░░░░░░░ 6%
 `TypeScript    ` █░░░░░░░░░░░░░░░░░░░ 6%
 
-> ⏱️ *Auto-updated: Thu, 31 Dec 2026 23:04:06 GMT*
+> ⏱️ *Auto-updated: Fri, 01 Jan 2027 05:02:48 GMT*
 <!-- LIVE-STATS:END -->
 
 ---
